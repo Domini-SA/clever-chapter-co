@@ -82,6 +82,7 @@ export const inside = {
     'The kit is digital. Right after paying you download the ebook, the cards and the weekly plan as PDF files. Print the cards, cut them out, keep them in any binder you already have.',
   noShip: 'We don’t ship a binder, a box or anything else.',
   paper: 'US Letter or A4 · black and white is fine',
+  photoAlt: 'A hand writing with a pen on a small notepad at a wooden desk by a window.',
   page: { kicker: 'Study kit · Ch. 5', title: ['Active', 'recall.'], lines: ['Close the book.', 'Say it out loud.'] },
   sheetLabel: 'Q · Recall',
   ebookNote: `The ebook: ${TECHNIQUES} techniques, ${EBOOK_PAGES} pages`,
@@ -135,6 +136,7 @@ export const techniques = {
   body: 'Each technique gets a short chapter in the ebook and five cards to practice it. Start with the tab that matches the problem: forgetting, losing focus or running out of time.',
   bodyMobile: 'Each technique gets a short chapter in the ebook and five cards to practice it.',
   pull: 'Pull a tab, try one tonight.',
+  photoAlt: 'Someone sitting on the grass, writing in an open notebook resting on their knees.',
   listLabel: 'The 12 techniques',
   cardsLabel: (name: string) => `${name} · 5 cards`,
   tryIt: 'Try it with the sample card below.',
@@ -223,6 +225,8 @@ export const adult = {
   share: 'Send this page to the adult paying',
   shared: 'Link copied. Paste it in a message.',
   shareTitle: `${PRODUCT} · for the adult paying`,
+  photoAlt:
+    'A student at a classroom table, face hidden behind an open blue book, with a stack of textbooks and a tablet beside them.',
   label: 'For the adult paying',
   title: 'What you are paying for',
   paras: [
@@ -239,12 +243,14 @@ export const buy = {
   priceKicker: PRODUCT,
   priceNote: 'One payment by card. No subscription.',
   refundLabel: `${REFUND_DAYS}-day refund`,
+  photoAlt: 'A dark desk at night with a closed notebook, a pen, a pink sticky note and a cup of coffee.',
   refund: `Not a fit? Email us within ${REFUND_DAYS} days and we refund the full ${PRICE}. No forms.`,
 };
 
 export const faq = {
   tab: 'Questions',
   title: ['Questions', 'adults ask'],
+  photoAlt: 'Hands holding a pen over an open notebook, resting on a folder.',
   aside: `Still unsure? Write to ${CONTACT}. A person answers within two business days.`,
   items: [
     {

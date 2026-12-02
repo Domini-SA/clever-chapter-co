@@ -1,6 +1,9 @@
 import { motion, useReducedMotion } from 'motion/react';
 import { useState } from 'react';
 
+import deskStickyNote from '@/assets/photos/desk-sticky-note.jpg';
+import notebookAndPen from '@/assets/photos/notebook-and-pen.jpg';
+import studentBehindBook from '@/assets/photos/student-behind-book.jpg';
 import { adult, buy, ctaLabel, faq, PRICE, sample } from '@/shared/content';
 import {
   Answer,
@@ -136,6 +139,15 @@ export function Adult() {
         <Reveal>
           <h2 className="display text-h2">{adult.student.title}</h2>
           <p className="mt-5 max-w-[30rem] text-body-l">{adult.student.body}</p>
+          <img
+            src={studentBehindBook}
+            alt={adult.photoAlt}
+            width={1024}
+            height={683}
+            loading="lazy"
+            decoding="async"
+            className="mt-8 block aspect-[3/2] w-full max-w-[30rem] rounded-sm object-cover shadow-card"
+          />
           <button
             type="button"
             onClick={share}
@@ -183,6 +195,15 @@ export function Buy() {
             {ctaLabel}
           </ButtonLink>
           <p className="mt-4 text-body text-text-soft-on-green">{buy.note}</p>
+          <img
+            src={deskStickyNote}
+            alt={buy.photoAlt}
+            width={1024}
+            height={683}
+            loading="lazy"
+            decoding="async"
+            className="mt-10 block aspect-[16/9] w-full max-w-[30rem] rounded-sm object-cover shadow-card"
+          />
         </Reveal>
         <div className="relative lg:pb-6">
           <Reveal i={1}>
@@ -213,6 +234,15 @@ export function Questions() {
             <Lines lines={faq.title} />
           </h2>
           <p className="mt-6 max-w-[20rem] text-body text-text-soft max-lg:hidden">{faq.aside}</p>
+          <img
+            src={notebookAndPen}
+            alt={faq.photoAlt}
+            width={1024}
+            height={683}
+            loading="lazy"
+            decoding="async"
+            className="mt-8 block aspect-[4/5] w-full max-w-[20rem] rounded-sm object-cover object-[55%_50%] shadow-card max-lg:hidden"
+          />
         </Reveal>
         <Reveal i={1}>
           <FaqList items={faq.items} />

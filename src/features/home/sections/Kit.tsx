@@ -1,6 +1,8 @@
 import { motion, useReducedMotion } from 'motion/react';
 import { useRef, useState, type KeyboardEvent } from 'react';
 
+import notebookOnGrass from '@/assets/photos/notebook-on-grass.jpg';
+import writingAtDesk from '@/assets/photos/writing-at-desk.jpg';
 import { how, inside, techniques } from '@/shared/content';
 import { ArrowIcon, BackIcon, cn, HandNote, Lines, Reveal, TabSection } from '@/shared/design-system';
 import { duration, easing } from '@/shared/motion/tokens';
@@ -39,6 +41,15 @@ export function Inside() {
           <p className="mt-5 text-body md:hidden">{inside.bodyMobile}</p>
           <p className="mt-8 text-body-l font-semibold">{inside.noShip}</p>
           <p className="mt-6 inline-block rounded-sm bg-surface-alt px-3 py-2 label">{inside.paper}</p>
+          <img
+            src={writingAtDesk}
+            alt={inside.photoAlt}
+            width={1024}
+            height={683}
+            loading="lazy"
+            decoding="async"
+            className="mt-10 block aspect-[4/3] w-full max-w-[34rem] rounded-sm object-cover object-[70%_50%] shadow-card max-md:aspect-[3/2]"
+          />
         </Reveal>
 
         <div className="grid grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] gap-x-4 gap-y-6 md:gap-x-0">
@@ -215,6 +226,15 @@ export function Techniques() {
           <p className="mt-6 max-w-[30rem] text-body-l max-md:hidden">{techniques.body}</p>
           <p className="mt-5 text-body md:hidden">{techniques.bodyMobile}</p>
           <HandNote className="mt-8 text-[1.25rem] font-semibold max-md:hidden">{techniques.pull}</HandNote>
+          <img
+            src={notebookOnGrass}
+            alt={techniques.photoAlt}
+            width={1024}
+            height={683}
+            loading="lazy"
+            decoding="async"
+            className="mt-8 block aspect-[4/3] w-full max-w-[30rem] rounded-sm object-cover object-[75%_50%] shadow-card max-md:aspect-[3/2]"
+          />
         </Reveal>
 
         <Reveal i={1}>
